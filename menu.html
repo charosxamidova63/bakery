@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menyu — Sensorika</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><img width="50px" src="banner.png" alt=""></span>
+                <span class="logo-text">Bakery</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-item">Bosh sahifa</a>
+                <div class="nav-item has-dropdown active">
+                    <span class="nav-link-text">Menyu <svg class="chevron" viewBox="0 0 10 6">
+                            <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"
+                                stroke-linecap="round" />
+                        </svg></span>
+                    <div class="dropdown">
+                        <a href="#mazali" class="dropdown-item"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                height="16" fill="currentColor" class="bi bi-cake" viewBox="0 0 16 16">
+                                <path
+                                    d="m7.994.013-.595.79a.747.747 0 0 0 .101 1.01V4H5a2 2 0 0 0-2 2v3H2a2 2 0 0 0-2 2v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4a2 2 0 0 0-2-2h-1V6a2 2 0 0 0-2-2H8.5V1.806A.747.747 0 0 0 8.592.802zM4 6a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v.414a.9.9 0 0 1-.646-.268 1.914 1.914 0 0 0-2.708 0 .914.914 0 0 1-1.292 0 1.914 1.914 0 0 0-2.708 0A.9.9 0 0 1 4 6.414zm0 1.414c.49 0 .98-.187 1.354-.56a.914.914 0 0 1 1.292 0c.748.747 1.96.747 2.708 0a.914.914 0 0 1 1.292 0c.374.373.864.56 1.354.56V9H4zM1 11a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v.793l-.354.354a.914.914 0 0 1-1.293 0 1.914 1.914 0 0 0-2.707 0 .914.914 0 0 1-1.292 0 1.914 1.914 0 0 0-2.708 0 .914.914 0 0 1-1.292 0 1.914 1.914 0 0 0-2.708 0 .914.914 0 0 1-1.292 0L1 11.793zm11.646 1.854a1.915 1.915 0 0 0 2.354.279V15H1v-1.867c.737.452 1.715.36 2.354-.28a.914.914 0 0 1 1.292 0c.748.748 1.96.748 2.708 0a.914.914 0 0 1 1.292 0c.748.748 1.96.748 2.707 0a.914.914 0 0 1 1.293 0Z" />
+                            </svg>
+                            Mazali shirinliklar</a>
+                        <a href="#yangi" class="dropdown-item"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                height="16" fill="currentColor" class="bi bi-stars" viewBox="0 0 16 16">
+                                <path
+                                    d="M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.73 1.73 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.73 1.73 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.73 1.73 0 0 0 3.407 2.31zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z" />
+                            </svg>
+                            Yangi mahsulotlar</a>
+                        <a href="#shokolad" class="dropdown-item"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                height="16" fill="currentColor" class="bi bi-cake2-fill" viewBox="0 0 16 16">
+                                <path
+                                    d="m2.899.804.595-.792.598.79A.747.747 0 0 1 4 1.806v4.886q-.532-.09-1-.201V1.813a.747.747 0 0 1-.1-1.01ZM13 1.806v4.685a15 15 0 0 1-1 .201v-4.88a.747.747 0 0 1-.1-1.007l.595-.792.598.79A.746.746 0 0 1 13 1.806m-3 0a.746.746 0 0 0 .092-1.004l-.598-.79-.595.792A.747.747 0 0 0 9 1.813v5.17q.512-.02 1-.055zm-3 0v5.176q-.512-.018-1-.054V1.813a.747.747 0 0 1-.1-1.01l.595-.79.598.789A.747.747 0 0 1 7 1.806" />
+                                <path
+                                    d="M4.5 6.988V4.226a23 23 0 0 1 1-.114V7.16c0 .131.101.24.232.25l.231.017q.498.037 1.02.055l.258.01a.25.25 0 0 0 .26-.25V4.003a29 29 0 0 1 1 0V7.24a.25.25 0 0 0 .258.25l.259-.009q.52-.018 1.019-.055l.231-.017a.25.25 0 0 0 .232-.25V4.112q.518.047 1 .114v2.762a.25.25 0 0 0 .292.246l.291-.049q.547-.091 1.033-.208l.192-.046a.25.25 0 0 0 .192-.243V4.621c.672.184 1.251.409 1.677.678.415.261.823.655.823 1.2V13.5c0 .546-.408.94-.823 1.201-.44.278-1.043.51-1.745.696-1.41.376-3.33.603-5.432.603s-4.022-.227-5.432-.603c-.702-.187-1.305-.418-1.745-.696C.408 14.44 0 14.046 0 13.5v-7c0-.546.408-.94.823-1.201.426-.269 1.005-.494 1.677-.678v2.067c0 .116.08.216.192.243l.192.046q.486.116 1.033.208l.292.05a.25.25 0 0 0 .291-.247M1 8.82v1.659a1.935 1.935 0 0 0 2.298.43.935.935 0 0 1 1.08.175l.348.349a2 2 0 0 0 2.615.185l.059-.044a1 1 0 0 1 1.2 0l.06.044a2 2 0 0 0 2.613-.185l.348-.348a.94.94 0 0 1 1.082-.175c.781.39 1.718.208 2.297-.426V8.833l-.68.907a.94.94 0 0 1-1.17.276 1.94 1.94 0 0 0-2.236.363l-.348.348a1 1 0 0 1-1.307.092l-.06-.044a2 2 0 0 0-2.399 0l-.06.044a1 1 0 0 1-1.306-.092l-.35-.35a1.935 1.935 0 0 0-2.233-.362.935.935 0 0 1-1.168-.277z" />
+                            </svg>
+                            Shkoladli tortlar</a>
+                        <a href="#bolalar" class="dropdown-item"> <svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                height="16" fill="currentColor" class="bi bi-balloon" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M8 9.984C10.403 9.506 12 7.48 12 5a4 4 0 0 0-8 0c0 2.48 1.597 4.506 4 4.984M13 5c0 2.837-1.789 5.227-4.52 5.901l.244.487a.25.25 0 1 1-.448.224l-.008-.017c.008.11.02.202.037.29.054.27.161.488.419 1.003.288.578.235 1.15.076 1.629-.157.469-.422.867-.588 1.115l-.004.007a.25.25 0 1 1-.416-.278c.168-.252.4-.6.533-1.003.133-.396.163-.824-.049-1.246l-.013-.028c-.24-.48-.38-.758-.448-1.102a3 3 0 0 1-.052-.45l-.04.08a.25.25 0 1 1-.447-.224l.244-.487C4.789 10.227 3 7.837 3 5a5 5 0 0 1 10 0m-6.938-.495a2 2 0 0 1 1.443-1.443C7.773 2.994 8 2.776 8 2.5s-.226-.504-.498-.459a3 3 0 0 0-2.46 2.461c-.046.272.182.498.458.498s.494-.227.562-.495" />
+                            </svg>
+                            Bolalar uchun maxsus</a>
+                        <a href="#biskvit" class="dropdown-item"><img width="25px"
+                                src="https://t3.ftcdn.net/jpg/02/98/47/98/360_F_298479873_6snBiNKsWGKwW0gAEoKKuJeZ2003jSEf.jpg"
+                                alt="">
+                            Biskvitli oladya</a>
+                        <a href="#pirojni" class="dropdown-item"><img width="25px"
+                                src="https://static.vecteezy.com/system/resources/previews/036/361/741/non_2x/belgium-waffles-dessert-with-coffee-cup-black-and-white-illustration-bakery-fresh-breakfast-clipart-for-menu-vector.jpg"
+                                alt="">
+                            Pirojnilar</a>
+                        <a href="#qahva" class="dropdown-item"><img width="20px"
+                                src="https://i.pinimg.com/736x/e2/cb/f7/e2cbf7d69dfc74e20233ae5424a56149.jpg" alt="">
+                            Qahva abonementlari</a>
+                        <a href="#bar" class="dropdown-item"><img width="25px"
+                                src="https://img.freepik.com/premium-vector/caipirinha-cocktail-hand-drawn-style_361213-787.jpg?semt=ais_hybrid"
+                                alt="">
+                            Bar menyusi</a>
+                    </div>
+                </div>
+                <div class="nav-item has-dropdown">
+                    <span class="nav-link-text">Karyera <svg class="chevron" viewBox="0 0 10 6">
+                            <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"
+                                stroke-linecap="round" />
+                        </svg></span>
+                    <div class="dropdown">
+                        <a href="about.html" class="dropdown-item"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                height="16" fill="currentColor" class="bi bi-person-workspace" viewBox="0 0 16 16">
+                                <path
+                                    d="M4 16s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1zm4-5.95a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5" />
+                                <path
+                                    d="M2 1a2 2 0 0 0-2 2v9.5A1.5 1.5 0 0 0 1.5 14h.653a5.4 5.4 0 0 1 1.066-2H1V3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v9h-2.219c.554.654.89 1.373 1.066 2h.653a1.5 1.5 0 0 0 1.5-1.5V3a2 2 0 0 0-2-2z" />
+                            </svg>
+                            Bizning missiya</a>
+                        <a href="about.html#vakansiya" class="dropdown-item"><svg xmlns="http://www.w3.org/2000/svg"
+                                width="16" height="16" fill="currentColor" class="bi bi-bag-plus" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M8 7.5a.5.5 0 0 1 .5.5v1.5H10a.5.5 0 0 1 0 1H8.5V12a.5.5 0 0 1-1 0v-1.5H6a.5.5 0 0 1 0-1h1.5V8a.5.5 0 0 1 .5-.5" />
+                                <path
+                                    d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z" />
+                            </svg>
+                            Bo'sh ish o'rinlari</a>
+                        <a href="about.html#loyiha" class="dropdown-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-rocket-takeoff" viewBox="0 0 16 16">
+                                <path
+                                    d="M9.752 6.193c.599.6 1.73.437 2.528-.362s.96-1.932.362-2.531c-.599-.6-1.73-.438-2.528.361-.798.8-.96 1.933-.362 2.532" />
+                                <path
+                                    d="M15.811 3.312c-.363 1.534-1.334 3.626-3.64 6.218l-.24 2.408a2.56 2.56 0 0 1-.732 1.526L8.817 15.85a.51.51 0 0 1-.867-.434l.27-1.899c.04-.28-.013-.593-.131-.956a9 9 0 0 0-.249-.657l-.082-.202c-.815-.197-1.578-.662-2.191-1.277-.614-.615-1.079-1.379-1.275-2.195l-.203-.083a10 10 0 0 0-.655-.248c-.363-.119-.675-.172-.955-.132l-1.896.27A.51.51 0 0 1 .15 7.17l2.382-2.386c.41-.41.947-.67 1.524-.734h.006l2.4-.238C9.005 1.55 11.087.582 12.623.208c.89-.217 1.59-.232 2.08-.188.244.023.435.06.57.093q.1.026.16.045c.184.06.279.13.351.295l.029.073a3.5 3.5 0 0 1 .157.721c.055.485.051 1.178-.159 2.065m-4.828 7.475.04-.04-.107 1.081a1.54 1.54 0 0 1-.44.913l-1.298 1.3.054-.38c.072-.506-.034-.993-.172-1.418a9 9 0 0 0-.164-.45c.738-.065 1.462-.38 2.087-1.006M5.205 5c-.625.626-.94 1.351-1.004 2.09a9 9 0 0 0-.45-.164c-.424-.138-.91-.244-1.416-.172l-.38.054 1.3-1.3c.245-.246.566-.401.91-.44l1.08-.107zm9.406-3.961c-.38-.034-.967-.027-1.746.163-1.558.38-3.917 1.496-6.937 4.521-.62.62-.799 1.34-.687 2.051.107.676.483 1.362 1.048 1.928.564.565 1.25.941 1.924 1.049.71.112 1.429-.067 2.048-.688 3.079-3.083 4.192-5.444 4.556-6.987.183-.771.18-1.345.138-1.713a3 3 0 0 0-.045-.283 3 3 0 0 0-.3-.041Z" />
+                                <path
+                                    d="M7.009 12.139a7.6 7.6 0 0 1-1.804-1.352A7.6 7.6 0 0 1 3.794 8.86c-1.102.992-1.965 5.054-1.839 5.18.125.126 3.936-.896 5.054-1.902Z" />
+                            </svg>
+                            Bizning loyihalar</a>
+                    </div>
+                </div>
+                <div class="nav-item has-dropdown">
+                    <span class="nav-link-text">Bog'lanish <svg class="chevron" viewBox="0 0 10 6">
+                            <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"
+                                stroke-linecap="round" />
+                        </svg></span>
+                    <div class="dropdown dropdown-contact">
+                        <p class="contact-title">Taklif va savollaringiz bormi?</p>
+                        <p class="contact-text">Operatorlarimiz siz bilan bog'lanishadi!</p>
+                        <a href="tel:+998947290307" class="contact-phone"><svg xmlns="http://www.w3.org/2000/svg"
+                                width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+                                <path
+                                    d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z" />
+                            </svg> +998 94 729 03 07</a>
+                        <p class="contact-address"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="bi bi-geo-alt" viewBox="0 0 16 16">
+                                <path
+                                    d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10" />
+                                <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                            </svg> Navoiy sh., Islom Karimov 90A</p>
+                    </div>
+                </div>
+                <div class="nav-item has-dropdown">
+                    <span class="nav-link-text">Manzillar <svg class="chevron" viewBox="0 0 10 6">
+                            <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"
+                                stroke-linecap="round" />
+                        </svg></span>
+                    <div class="dropdown dropdown-map">
+                        <p class="contact-title"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="bi bi-geo-alt" viewBox="0 0 16 16">
+                                <path
+                                    d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10" />
+                                <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                            </svg> Bizning manzil</p>
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6103.655792125635!2d65.37341592847231!3d40.10154996345937!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f51c6cc3c5d5577%3A0xaaab75e1fe28ff48!2sSENSORIKA!5e0!3m2!1sru!2s!4v1776168286635!5m2!1sru!2s"
+                            width="320" height="220" style="border:0;border-radius:8px;" allowfullscreen=""
+                            loading="lazy"></iframe>
+                    </div>
+                </div>
+            </nav>
+            <div class="nav-actions">
+                <a href="login.html" class="btn-ghost">Kirish</a>
+                <a href="register.html" class="btn-solid">Ro'yxatdan o'tish</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Dark mode">
+                    <span class="sun"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-sun-fill" viewBox="0 0 16 16">
+                            <path
+                                d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708" />
+                        </svg></span><span class="moon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                            fill="currentColor" class="bi bi-moon-stars" viewBox="0 0 16 16">
+                            <path
+                                d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278M4.858 1.311A7.27 7.27 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.32 7.32 0 0 0 5.205-2.162q-.506.063-1.029.063c-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286" />
+                            <path
+                                d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.73 1.73 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.73 1.73 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.73 1.73 0 0 0 1.097-1.097zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z" />
+                        </svg></span>
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="index.html" class="mobile-nav-item">Bosh sahifa</a>
+            <details class="mobile-dropdown">
+                <summary>Menyu</summary>
+                <a href="#mazali">Mazali shirinliklar</a>
+                <a href="#yangi">Yangi mahsulotlar</a>
+                <a href="#shokolad">Shkoladli batonchiklar</a>
+                <a href="#bolalar">Bolalar uchun maxsus</a>
+                <a href="#biskvit">Biskvitli oladya</a>
+                <a href="#pirojni">Pirojnilar</a>
+                <a href="#qahva">Qahva abonementlari</a>
+                <a href="#bar">Bar menyusi</a>
+            </details>
+            <details class="mobile-dropdown">
+                <summary>Karyera</summary>
+                <a href="about.html">Bizning missiya</a>
+                <a href="about.html#vakansiya">Bo'sh ish o'rinlari</a>
+                <a href="about.html#loyiha">Bizning loyihalar</a>
+            </details>
+            <a href="contact.html" class="mobile-nav-item">Bog'lanish</a>
+            <a href="index.html" class="mobile-nav-item">Manzillar</a>
+        </div>
+    </div>
+
+    <div class="page-hero">
+        <h1>Bizning Menyu </h1>
+        <p>Qo'lda tayyorlangan barcha shirinliklarimiz</p>
+        <br>
+        <img style="position: absolute; display: flex; margin-left: 1600px; top: 50px; " width="293px" src="logo.png" alt="">
+    </div>
+
+    <section class="section" style="padding-top:40px;">
+        <div class="container">
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="all">Hammasi</button>
+                <button class="tab-btn" data-tab="mazali">Mazali shirinliklar</button>
+                <button class="tab-btn" data-tab="yangi">Yangilar</button>
+                <button class="tab-btn" data-tab="shokolad">Shokolad</button>
+                <button class="tab-btn" data-tab="bolalar">Bolalar uchun</button>
+                <button class="tab-btn" data-tab="biskvit">Mini eklerlar</button>
+                <button class="tab-btn" data-tab="pirojni">Pirojnilar</button>
+                <button class="tab-btn" data-tab="qahva">Qahva</button>
+                <button class="tab-btn" data-tab="bar">Bar</button>
+            </div>
+
+            <div id="mazali" class="menu-section" style="margin-top:40px;">
+                <h2 class="section-title" style="text-align:left;font-size:1.5rem;margin-bottom:24px;">Mazali
+                    shirinliklar</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-img"><img width="300px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/462_1773222800.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Shokoladli tort</h3>
+                            <p>Belgiyalik shokolad kremi</p>
+                            <div class="product-footer"><span class="price">120 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="300px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/22891715177779.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Chizkeyk San-Sebastyan</h3>
+                            <p>Tvorog-qaymoqli chizkeyk</p>
+                            <div class="product-footer"><span class="price">95 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="300px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/477_1745314083.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Ekler Lotus-karamel</h3>
+                            <p>Fundukli lotus nachinkasi va karamelli krustillant</p>
+                            <div class="product-footer"><span class="price">25 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="300px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/362_1715420814.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Kruasan</h3>
+                            <p>Pistali oshirma qatlama xamir.</p>
+                            <div class="product-footer"><span class="price">18 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="yangi" class="menu-section" style="margin-top:56px;">
+                <h2 class="section-title" style="text-align:left;font-size:1.5rem;margin-bottom:24px;"> Yangi
+                    mahsulotlar</h2>
+                <div class="products-grid">
+                    <div class="product-card product-card--new"><span class="badge">Yangi</span>
+                        <div class="product-img"><img width="300px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/11421772018630.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Pirojniy Funduk-olmali</h3>
+                            <p>Bodomli biskvit, xrustilant, glazur, shokoladli dekor bilan bezatilgan.</p>
+                            <div class="product-footer"><span class="price">39 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card product-card--new"><span class="badge">Yangi</span>
+                        <div class="product-img"><img width="300px" height="250px"
+                                src="https://i.pinimg.com/736x/5c/20/aa/5c20aa662b8a5f3d926ac40035a3836a.jpg" alt="">
+                        </div>
+                        <div class="product-info">
+                            <h3>Donat shokoladli</h3>
+                            <p>Belgiyalik glazur bilan</p>
+                            <div class="product-footer"><span class="price">14 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="shokolad" class="menu-section" style="margin-top:56px;">
+                <h2 class="section-title" style="text-align:left;font-size:1.5rem;margin-bottom:24px;">Muzqaymoqlar</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-img"><img width="272px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/462_1772019564.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Muzqaymoq Plombir-babl</h3>
+                            <p>Shirinligini yeb ko'rsang bilasan!</p>
+                            <div class="product-footer"><span class="price">25 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="272px" height="250px"
+                                src="https://i.pinimg.com/1200x/22/a7/d0/22a7d0ce7700f7169b5990609f5d458f.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Bloom muzqaymoq</h3>
+                            <p>Har xil assortimentlardan tayyorlangan</p>
+                            <div class="product-footer"><span class="price">120 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="270px" height="250px"
+                                src="https://i.pinimg.com/1200x/20/71/d8/2071d808deb89482cea488faff82ec29.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Shokoladli muzqaymoq</h3>
+                            <p>Meva va shokoladlar bilan bezatilgan</p>
+                            <div class="product-footer"><span class="price">25 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bolalar uchun -->
+            <div id="bolalar" class="menu-section" style="margin-top:56px;">
+                <h2 class="section-title" style="text-align:left;font-size:1.5rem;margin-bottom:24px;">Bolalar uchun
+                    maxsus</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-img"><img width="300px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/462_1773317954.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Tort Stich</h3>
+                            <p>Qahva singdirilgan shokoladli shifon biskvit, trufel-shokoladli </p>
+                            <div class="product-footer"><span class="price">249 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="300px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/362_1719659760.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Ledenets o'yinchoqli</h3>
+                            <p>Shakar kukuni, suv, mastika</p>
+                            <div class="product-footer"><span class="price">17 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div id="biskvit" class="menu-section" style="margin-top:56px;">
+                <h2 class="section-title" style="text-align:left;font-size:1.5rem;margin-bottom:24px;">Mini eklerlar</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-img"><img width="300px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/477_1740211619.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Mini ekler Assorti</h3>
+                            <p>Eklerlar assortisi uchta turdan iborat: "Baunti", "O'rikli" va "Qahvali".</p>
+                            <div class="product-footer"><span class="price">99 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="300px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/362_1715332658.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Mini ekler Zavarnoy</h3>
+                            <p>Qaynoq suvga qorilgan xamir, sariyog'li krem.</p>
+                            <div class="product-footer"><span class="price">62 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="pirojni" class="menu-section" style="margin-top:56px;">
+                <h2 class="section-title" style="text-align:left;font-size:1.5rem;margin-bottom:24px;">Pirojnilar
+                </h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-img"><img width="275px" height="250px"
+                                src="https://i.pinimg.com/736x/b1/ed/73/b1ed73c803d867e3133da7d3a494103a.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Napoleon</h3>
+                            <p>Krem bilan</p>
+                            <div class="product-footer"><span class="price">16 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="271px" height="250px"
+                                src="https://i.pinimg.com/736x/04/e3/48/04e348dbed3e44e3cc4d33cf8f9d165f.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Medovik</h3>
+                            <p>Asal qatlamli</p>
+                            <div class="product-footer"><span class="price">15 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="271px" height="250px"
+                                src="https://i.pinimg.com/1200x/54/48/24/544824e128d2b531e995d1888109972e.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Eklair</h3>
+                            <p>Shokoladli glazur</p>
+                            <div class="product-footer"><span class="price">12 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div id="qahva" class="menu-section" style="margin-top:56px;">
+                <h2 class="section-title" style="text-align:left;font-size:1.5rem;margin-bottom:24px;">Qahva
+                    abonementlari</h2>
+                <div class="products-grid">
+                    <div class="product-card product-card--hot"><span class="badge badge--hot"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-fire" viewBox="0 0 16 16">
+  <path d="M8 16c3.314 0 6-2 6-5.5 0-1.5-.5-4-2.5-6 .25 1.5-1.25 2-1.25 2C11 4 9 .5 6 0c.357 2 .5 4-2 6-1.25 1-2 2.729-2 4.5C2 14 4.686 16 8 16m0-1c-1.657 0-3-1-3-2.75 0-.75.25-2 1.25-3C6.125 10 7 10.5 7 10.5c-.375-1.25.5-3.25 2-3.5-.179 1-.25 2 1 3 .625.5 1 1.364 1 2.25C11 14 9.657 15 8 15"/>
+</svg> Top</span>
+                        <div class="product-img"><img width="271px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/477_1746535290.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Kapuchino</h3>
+                            <p>Italyan uslubida</p>
+                            <div class="product-footer"><span class="price">22 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="271px" height="250px"
+                                src="https://i.pinimg.com/1200x/bd/de/a0/bddea0e4dbe2f7a9cffa8cab5194cb74.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Ice Latte</h3>
+                            <p>Sut ko'piklari</p>
+                            <div class="product-footer"><span class="price">24 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="271px" height="250px"
+                                src="https://i.pinimg.com/736x/67/93/3b/67933bd8c89f48f5588c716b430c581f.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Espresso</h3>
+                            <p>Kuchli va aromatli</p>
+                            <div class="product-footer"><span class="price">15 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bar -->
+            <div id="bar" class="menu-section" style="margin-top:56px;padding-bottom:20px;">
+                <h2 class="section-title" style="text-align:left;font-size:1.5rem;margin-bottom:24px;"> Bar menyusi
+                </h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-img"><img width="271px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/362_1719310784.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Apelsinli Fresh</h3>
+                            <p>Tabiiy apelsin sharbati</p>
+                            <div class="product-footer"><span class="price">50 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img"><img width="271px" height="250px"
+                                src="https://safiabakery.uz/uploads/products/362_1721294600.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Rezavor mevali smuzi</h3>
+                            <p>Meva va qaymoq</p>
+                            <div class="product-footer"><span class="price">42 000 so'm</span><button class="add-btn">+
+                                    Qo'shish</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo"><span class="logo-icon"><img width="50px" src="banner.png" alt=""></span><span class="logo-text">Sensorika</span></div>
+                <p>Sevgi bilan pishirilgan shirinliklar.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><img width="30px" src="insta.png" alt=""> Instagram</a>
+                    <a href="#" class="social-link"><img width="30px" src="tg.png" alt=""> Telegram</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Havolalar</h4>
+                <a href="index.html">Bosh sahifa</a>
+                <a href="menu.html">Menyu</a>
+                <a href="about.html">Karyera</a>
+                <a href="contact.html">Bog'lanish</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Aloqa</h4>
+                <p>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-telephone" viewBox="0 0 16 16">
+                        <path
+                            d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z" />
+                    </svg> +998 94 729 03 07
+                </p>
+                <p>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-geo-alt" viewBox="0 0 16 16">
+                        <path
+                            d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10" />
+                        <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                    </svg> Navoiy sh., Islom Karimov 90A
+                </p>
+                <p>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-clock" viewBox="0 0 16 16">
+                        <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                        <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                    </svg> 09:00 - 21:00, har kuni
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Sensorika. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
